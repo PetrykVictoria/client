@@ -1,0 +1,19 @@
+.long-sentence {
+  background-color: #fff3b0; /* пастельно-жовтий */
+  border-radius: 3px;
+  padding: 1px 2px;
+}
+
+.complex {
+  background-color: #d1c4ff; /* пастельно-фіолетовий */
+  border-radius: 3px;
+  padding: 1px 2px;
+  cursor: help;
+}
+
+.spelling-error {
+  background-color: #ffcdd2; /* пастельно-червоний */
+  text-decoration: underline wavy red;
+  border-radius: 3px;
+  cursor: help;
+}
